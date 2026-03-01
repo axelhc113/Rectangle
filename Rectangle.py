@@ -1,5 +1,5 @@
 # Name: Axel Hidrovo
-# Course: 261
+# Course: CIS261
 # Lab: Rectangle
 
 class Rectangle:
